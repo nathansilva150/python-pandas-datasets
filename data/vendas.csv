@@ -1,0 +1,11 @@
+id,data,produto,categoria,quantidade,preco_unitario
+1,2026-01-05,Mouse,Perifericos,3,50
+2,2026-01-06,Teclado,Perifericos,2,120
+3,2026-01-07,Monitor,Monitores,1,900
+4,2026-01-08,Mouse,Perifericos,5,50
+5,2026-01-09,Notebook,Computadores,1,3500
+6,2026-01-10,Teclado,Perifericos,4,120
+7,2026-01-11,Monitor,Monitores,2,900
+8,2026-01-12,Mouse,Perifericos,2,50
+9,2026-01-13,Notebook,Computadores,2,3500
+10,2026-01-14,Teclado,Perifericos,3,120
